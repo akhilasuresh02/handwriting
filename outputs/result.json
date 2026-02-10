@@ -1,0 +1,4 @@
+{
+    "image": "images/page1.jpg",
+    "text": "2. Preprocess the uploaded images.\n- raw image normalized\n- convest to grayscale\n\n3. Legment the document into content regions\n- CV techniques ured to identify which\npast contains diagrams & text\n\n4. Apply handwriting recognition to text\nregions only.\n"
+}
