@@ -1,0 +1,28 @@
+# Virtual environment
+venv/
+trocr_env/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Outputs
+outputs/
+temp_preprocessed.jpg
+
+# Secrets
+.env
+*.key
+
+# Models
+*.pt
+*.pth
+*.onnx
+*.zip
+
+# IDE
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db
